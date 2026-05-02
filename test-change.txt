@@ -1,2 +1,2 @@
 I am testing the change in the file. This is a new line added to the file. 
-I want to see how git tracks changes in this file. I want one more file. I want second line. 
+I want to see how git tracks changes in this file. I want one more file.
